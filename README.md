@@ -1,10 +1,10 @@
 # Learn or Die: Language Teacher
 
-**Learn English, Chinese, Japanese, Spanish, German, Portuguese or French while you play Minecraft.**
+**Learn English, Chinese, Japanese, Spanish, German, Portuguese, French or Italian while you play Minecraft.**
 
 Website: **[learnordie.me](https://learnordie.me)**
 
-Your teacher watches what you do and says it out loud in the language you learn: 我在挖泥土 *wǒ zài wā ní tǔ* in Chinese, *Estoy cavando la tierra* in Spanish, *Ich grabe die Erde* in German, *Estou cavando a terra* in Portuguese, *Je creuse la terre* in French, 私は土を掘っています *watashi wa tsuchi o hotte imasu* in Japanese: "I am digging the dirt". The sentence shows up on screen with English (and pinyin for Chinese, romaji for Japanese), so you hear it, see it and understand it at the same time.
+Your teacher watches what you do and says it out loud in the language you learn: 我在挖泥土 *wǒ zài wā ní tǔ* in Chinese, *Estoy cavando la tierra* in Spanish, *Ich grabe die Erde* in German, *Estou cavando a terra* in Portuguese, *Je creuse la terre* in French, *Sto scavando la terra* in Italian, 私は土を掘っています *watashi wa tsuchi o hotte imasu* in Japanese: "I am digging the dirt". The sentence shows up on screen with English (and pinyin for Chinese, romaji for Japanese), so you hear it, see it and understand it at the same time.
 
 Then she quizzes you. Answer right and you get buffs. Answer wrong and you get debuffs. Five wrong answers in a row and she gets angry and throws everything you carry on the ground. In a Hardcore world, one wrong answer is game over.
 
@@ -25,6 +25,7 @@ One file is the whole mod: pick your language and your Minecraft version. The sa
 | Portuguese (Brazil) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-portuguese-0.6.9+mc26.3.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-portuguese-0.6.9+mc1.21.1.jar) |
 | English | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-english-0.6.9+mc26.3.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-english-0.6.9+mc1.21.1.jar) |
 | French | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-french-0.6.9+mc26.3.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-french-0.6.9+mc1.21.1.jar) |
+| Italian | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-italian-0.6.9+mc26.3.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.6.9/learn-or-die-italian-0.6.9+mc1.21.1.jar) |
 
 Several languages can be installed together. All versions are on the [Releases](https://github.com/Larenlearn/learn-or-die/releases) page.
 
@@ -32,9 +33,9 @@ The mod is also on CurseForge: [Learn Chinese](https://www.curseforge.com/minecr
 
 ## What's inside
 
-- **Seven languages.** English, Mandarin Chinese, Japanese, Spanish, German, Brazilian Portuguese and French, each in its own file. Install the ones you want and switch between them in the settings. The English teacher shows the translation in your own language, Spanish, Portuguese, German, Chinese or Japanese: pick it in the settings (I → Translations) or let the mod follow your game's language; without a translation the quiz is a listening one.
+- **Eight languages.** English, Mandarin Chinese, Japanese, Spanish, German, Brazilian Portuguese, French and Italian, each in its own file. Install the ones you want and switch between them in the settings. The English teacher shows the translation in your own language, Spanish, Portuguese, German, Chinese or Japanese: pick it in the settings (I → Translations) or let the mod follow your game's language; without a translation the quiz is a listening one.
 - **Thousands of spoken phrases** about what you do: mining, chopping trees, placing blocks, eating, fighting, sleeping, the weather and more (2,700+ in every language), 500+ words per language. Studio-quality voices that play offline, no account or API key.
-- **Numbers the way people say them.** Pick up or hold a stack and the teacher counts it with the right grammar: 我捡到十四根木头, 私は原木を14本拾いました, Ich nehme vierzehn Stück Holz, Recogí veintiún diamantes, Peguei duas maçãs, J'ai ramassé vingt et une torches, I picked up fourteen apples.
+- **Numbers the way people say them.** Pick up or hold a stack and the teacher counts it with the right grammar: 我捡到十四根木头, 私は原木を14本拾いました, Ich nehme vierzehn Stück Holz, Recogí veintiún diamantes, Peguei duas maçãs, J'ai ramassé vingt et une torches, Ho raccolto quattordici mele, I picked up fourteen apples.
 - **The sentence on screen** with its English translation, Chinese with characters and pinyin, Japanese with its romaji. Words are coloured by their role in the sentence: pronoun, verb, object. Hold Right Shift to show pinyin.
 - **Quizzes** about phrases the teacher has already said. Four answers in the language you learn: pick one with the keys 1–4 or the mouse. In singleplayer the world stops while you choose.
 - **Draw the characters.** Chinese and Japanese: set Quiz to *drawing* and draw the word with the mouse, stroke by stroke: a right stroke turns to ink, a wrong one flashes red. Stuck? *Skip (no penalty)*, or *Show result* and the teacher draws it for you.
