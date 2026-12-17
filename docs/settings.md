@@ -19,14 +19,14 @@ New to the mod? Start with [the four settings most players change](#the-four-set
 | **Teacher** | Switches the teacher on or off. Off: no voice, no text, no questions. The key **N** does the same. | **ON**, OFF |
 | **Language** | The language the teacher speaks and asks about. The list shows the language files you installed. | the installed languages |
 | **Translations** (English, Chinese and German teachers) | The language of the translation under the teacher's lines. *Game language* follows your Minecraft language; when the teacher has no translation in it, you get English. | **game language**, or one of the teacher's translation languages |
-| **Teacher's look** *(from 0.6.1, Chinese)* | Which drawing of the teacher you see. | **pixel**, Linnle210 |
+| **Teacher's look** *(Chinese from 0.6.1, Russian from 0.7.0)* | Which drawing of the teacher you see. | Chinese: **pixel**, Linnle210. Russian: **tracksuit**, fur hat, balalaika, cosmonaut |
 | **Speed** | How fast the teacher speaks. The key **K** switches it too. | **normal**, slow |
 | **Volume** | How loud the teacher is. | 0–100 %, **100 %** |
-| **Sound** | OFF: you do not hear the teacher, but her text still appears and the questions still come. What you ask for is still spoken: the name of what you look at (**V**), a listening question, *Play* in the Dictionary. The key **M** does the same. | **ON**, OFF |
-| **Repeat every** | While you keep doing the same thing (you hold the button and keep mining), the teacher says its phrase again this often. *Never*: she says it once when you start. | **never**, 3 s … 60 s |
-| **Same phrase again** *(from 0.6.1)* | How soon the teacher may say a phrase she has already said. *At once*: every time you start the action again. *10 s*: you mine cobblestone all the time, and she says it once in 10 seconds at most. A phrase you hear for the first time is never held back. If she repeats herself too much, set 30 s or 1 min. | at once, **10 s**, 30 s, 1 min, 5 min |
+| **Sound** | OFF: you do not hear the teacher, but the text still appears and the questions still come. What you ask for is still spoken: the name of what you look at (**V**), a listening question, *Play* in the Dictionary. The key **M** does the same. | **ON**, OFF |
+| **Repeat every** | While you keep doing the same thing (you hold the button and keep mining), the teacher says its phrase again this often. *Never*: the teacher says it once when you start. | **never**, 3 s … 60 s |
+| **Same phrase again** *(from 0.6.1)* | How soon the teacher may repeat a phrase. *At once*: every time you start the action again. *10 s*: you mine cobblestone all the time, and the teacher says it once in 10 seconds at most. A phrase you hear for the first time is never held back. Too many repeats? Set 30 s or 1 min. | at once, **10 s**, 30 s, 1 min, 5 min |
 | **Text size** | Size of the teacher's text on the screen. | 1×–3×, **2×** |
-| **Pinyin** (Chinese, Japanese) | Shows how the words are read above them. OFF hides the readings everywhere: in the teacher's text, under the answers of a question, in the chat, the exam result, the tooltips and the dictionary. With it off, hold **Right Shift** to see the reading for a moment. | **ON**, OFF |
+| **Pinyin** (Chinese, Japanese; **Latin letters** in Russian) | Shows how the words are read above them (in Russian: in Latin letters, with the stress marked). OFF hides the readings everywhere: in the teacher's text, under the answers of a question, in the chat, the exam result, the tooltips and the dictionary. With it off, hold **Right Shift** to see the reading for a moment. | **ON**, OFF |
 | **English** | Shows the translation under each line. | **ON**, OFF |
 | **Quiz** | How the teacher tests you. *choice*: pick one of four answers (keys 1–4 or the mouse). *typing*: type the phrase. *speech*: say it into the microphone (hidden when Microphone is OFF). *drawing* (Chinese and Japanese, from 0.6.3): draw the word with the mouse, stroke by stroke; *Skip (no penalty)* and *Show result* under the paper. *mixed*: all of them by turns (from 0.6.1; before it, choice and speech). *off*: no questions. | **choice**, typing, speech, drawing, mixed, off |
 | **Penalty** | What a wrong answer costs. *none*: nothing. *debuff*: two bad effects for a while. *mobs*: five random hostile mobs appear around you (any but the Ender Dragon), and a right answer brings five friendly ones instead of good effects. *hearts*: you lose a heart for good; ten mistakes and you die. *hardcore*: one mistake and you die. | none, **debuff**, mobs, hearts, hardcore |
@@ -47,6 +47,7 @@ New to the mod? Start with [the four settings most players change](#the-four-set
 - A different word is not forgiven: *roja* is not *rosa*.
 - **Chinese:** type characters or pinyin. Tones are optional, as marks (*wǒ*) or numbers (*wo3*). If you type them, they must be right. Type *ü* as *v* (*nv* for *nǚ*).
 - **Japanese:** type kanji, kana or romaji, the way a Japanese keyboard takes it: *shi* or *si*, *tsu* or *tu*.
+- **Russian:** type Russian letters or the Latin ones of the line under the phrase (*Ya kopayu zemlyu*). *е* for *ё* and *и* for *й* are forgiven.
 - Enter with an empty box does nothing. When the time runs out, an empty box counts as no answer.
 
 ## Exam page
@@ -76,10 +77,11 @@ The exam asks the phrases that came up most: up to 20 questions, one right after
 | **Score size** | Size of that counter. | 0.5×–3×, **1×** |
 | **Position** | The teacher's text at the bottom (above the hotbar) or at the top of the screen. | **bottom**, top |
 | **Learned words** | A phrase you answered right is learned. *forever*: the teacher never says or asks it again in this world. *until death*: it comes back after you die. *back in 60 min*: it comes back after an hour. | **forever**, until death, back in 60 min |
+| **Learned after N correct** *(from 0.7.0)* | How many right answers make a phrase learned. Learned phrases appear in the dictionary (J). | 1–10, **1** |
 | **Rewards** | Good effects (speed, regeneration, jump boost, haste) for a right answer; with Penalty *mobs*, five friendly mobs instead. | **ON**, OFF |
 | **Pause on question** | Pauses the game while a question with buttons is open (singleplayer only). Spoken questions never pause. | **ON**, OFF |
-| **Angry teacher** | What the teacher does after too many wrong answers in a row. *drops all*: everything you carry falls on the ground, armour too; pick it up again. *takes all*: it is gone for good. *off*: she never gets angry. | **drops all**, takes all, off |
-| **Angry after N wrong** | How many wrong answers in a row make her angry. | 1–10, **5** |
+| **Angry teacher** | What the teacher does after too many wrong answers in a row. *drops all*: everything you carry falls on the ground, armour too; pick it up again. *takes all*: it is gone for good. *off*: the teacher never gets angry. | **drops all**, takes all, off |
+| **Angry after N wrong** | How many wrong answers in a row make the teacher angry. | 1–10, **5** |
 | **Hardcore worlds: a mistake kills** | ON: in a Hardcore world one wrong answer kills you, whatever Penalty is set to. OFF: Hardcore worlds use your Penalty like every other world. | **ON**, OFF |
 | **Update notice** | Tells you in the chat when a new version is out. It asks learnordie.me once per game; nothing is downloaded. | **ON**, OFF |
 | **Question timer** | Shows "Next question in N s" under the counter. | **ON**, OFF |
@@ -91,7 +93,7 @@ The exam asks the phrases that came up most: up to 20 questions, one right after
 
 ## What the teacher talks about
 
-Switch kinds of phrases on or off. When you do many things at once, the teacher finishes the phrase she is saying and then says only the newest one.
+Switch kinds of phrases on or off. When you do many things at once, the teacher finishes the current phrase and then says only the newest one.
 
 | Group | Phrases | Default |
 |---|---|---|
@@ -100,7 +102,7 @@ Switch kinds of phrases on or off. When you do many things at once, the teacher 
 | **I am mining…** | Breaking stone, ore, dirt, sand, glass, wool and every other block that is not a tree or a plant. | ON |
 | **I am cutting…** | Breaking trees and plants: chopping a tree, cutting grass, picking flowers, harvesting wheat. | ON |
 | **I am placing…** | "I am placing the stone." when you put a block down. | ON |
-| **Actions** | Fishing, sleeping, eating, drinking, feeding animals, opening doors and chests, using a crafting table or a furnace. | ON |
+| **Actions** | Fishing, sleeping, eating, drinking, feeding animals, opening doors and chests, using a crafting table or a furnace, taking food or ingots out of a furnace (from 0.7.0: "I cooked the chicken."). | ON |
 | **Movement** | Walking, running, sneaking, swimming, flying, climbing, jumping, riding. | OFF |
 | **Held item** | The name of the item you switch to in your hotbar. | ON |
 | **Combat** | Hitting, killing, being hurt, falling, burning. | ON |
