@@ -18,15 +18,15 @@ One file is the whole mod: pick your language and your Minecraft version. The sa
 
 | Language | Minecraft 26.4 | Minecraft 1.21.1 |
 |---|---|---|
-| Chinese (Mandarin) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-chinese-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-chinese-0.7.1+mc1.21.1.jar) |
-| Japanese | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-japanese-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-japanese-0.7.1+mc1.21.1.jar) |
-| Spanish | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-spanish-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-spanish-0.7.1+mc1.21.1.jar) |
-| German | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-german-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-german-0.7.1+mc1.21.1.jar) |
-| Portuguese (Brazil) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-portuguese-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-portuguese-0.7.1+mc1.21.1.jar) |
-| English | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-english-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-english-0.7.1+mc1.21.1.jar) |
-| French | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-french-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-french-0.7.1+mc1.21.1.jar) |
-| Italian | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-italian-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-italian-0.7.1+mc1.21.1.jar) |
-| Russian | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-russian-0.7.1+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.1/learn-or-die-russian-0.7.1+mc1.21.1.jar) |
+| Chinese (Mandarin) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-chinese-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-chinese-0.7.2+mc1.21.1.jar) |
+| Japanese | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-japanese-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-japanese-0.7.2+mc1.21.1.jar) |
+| Spanish | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-spanish-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-spanish-0.7.2+mc1.21.1.jar) |
+| German | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-german-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-german-0.7.2+mc1.21.1.jar) |
+| Portuguese (Brazil) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-portuguese-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-portuguese-0.7.2+mc1.21.1.jar) |
+| English | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-english-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-english-0.7.2+mc1.21.1.jar) |
+| French | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-french-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-french-0.7.2+mc1.21.1.jar) |
+| Italian | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-italian-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-italian-0.7.2+mc1.21.1.jar) |
+| Russian | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-russian-0.7.2+mc26.4.jar) | [Download](https://github.com/Larenlearn/learn-or-die/releases/download/v0.7.2/learn-or-die-russian-0.7.2+mc1.21.1.jar) |
 
 Several languages can be installed together. Still on Minecraft 26.3? [Version 0.6.9](https://github.com/Larenlearn/learn-or-die/releases/tag/v0.6.9) works there (all languages but Russian). All versions are on the [Releases](https://github.com/Larenlearn/learn-or-die/releases) page.
 
@@ -42,7 +42,7 @@ The mod is also on CurseForge: [Learn Chinese](https://www.curseforge.com/minecr
 - **Draw the characters.** Chinese and Japanese: switch *Drawing questions* on and draw the word with the mouse, stroke by stroke: a right stroke turns to ink, a wrong one flashes red. Stuck? *Skip (no penalty)*, or *Show result* and the teacher draws it for you.
 - **Typed answers.** Switch *Typing questions* on and write the phrase on your keyboard. Missing accents and small typos are forgiven, and the right spelling is shown; a different word is not. Chinese in characters or pinyin (tones optional, but right if you type them), Japanese in kanji, kana or romaji, Russian in Cyrillic or Latin letters.
 - **An exam.** Every 20 minutes of play the teacher asks the phrases that came up most, up to 20 questions one after another, and shows your score with every answer. Buttons and typing by default, voice if you want it, no penalties unless you switch them on. Start one any time or switch it off in Settings → Exam.
-- **Rewards and punishments.** Regeneration, speed, haste, strength... or slowness, blindness, nausea, poison...
+- **Rewards and punishments.** Regeneration, speed, haste, strength... or slowness, blindness, nausea, poison... You choose which ones can come.
 - **Monsters for a wrong answer.** Set Penalty to *5 monsters* and every wrong answer brings five random hostile mobs around you, any of the game's monsters except the Ender Dragon: the Wither and the Warden too, and now and then a charged creeper. A right answer then brings five friendly mobs.
 - **An angry teacher.** Five wrong answers in a row and the teacher throws everything you carry on the ground, armour too. Or takes it all for good, or never gets angry: your choice.
 - **Hardcore.** Set Penalty to *hardcore (death)* and one wrong answer kills you. With the English teacher it is the cowboy's revolver that does it.
@@ -129,8 +129,9 @@ From then on the helper starts with the game by itself and closes when you quit.
 - **Singleplayer.** Rewards, punishments and the angry teacher only work in singleplayer. On a server the teacher still talks and asks questions, but nothing happens to you.
 - **Client-side.** Install it in your own game only, not on a server.
 - **No internet needed to play.** All the teacher's speech is inside the language file, which is why each is 80–210 MB. Only the voice answers setup downloads once. Once per game the mod asks learnordie.me which version is the newest and tells you in the chat when a new one is out; nothing is downloaded, and Settings → Screen → New version message turns it off.
-- **No punishments:** Settings → Penalties → Penalty: *none*, Angry teacher: *OFF*.
-- **The angry teacher:** Settings → Penalties → Angry teacher: *drops your items* (the default), *takes your items*, or *OFF*. *Gets angry after* sets how many mistakes in a row make the teacher angry.
+- **No punishments:** Settings → Rewards & penalties → Penalty: *none*, Angry teacher: *OFF*.
+- **An effect gets in your way?** Settings → Rewards & penalties → *Good effects* or *Bad effects*: switch off the ones you don't want. *Reward: OFF* turns the rewards off.
+- **The angry teacher:** Settings → Rewards & penalties → Angry teacher: *drops your items* (the default), *takes your items*, or *OFF*. *Gets angry after* sets how many mistakes in a row make the teacher angry.
 - **More languages are planned.** Tell me which one you want next in the comments under my videos (links below)!
 - **No microphone?** Your first world asks; answer *No microphone* and voice questions are hidden. Settings → Voice → Microphone changes it.
 - **Found a bug or have an idea?** In the game: Settings → Help → *Report a problem* uploads the mod's logs and copies a link; paste it in #bug-reports on [our Discord](https://discord.gg/Sr5YVZEyk3). Or [open an issue](https://github.com/Larenlearn/learn-or-die/issues).

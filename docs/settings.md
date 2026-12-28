@@ -5,18 +5,18 @@ Every setting is saved as soon as you change it. The value in **bold** is the de
 
 New to the mod? Start with [the four settings most players change](#the-four-settings-most-players-change).
 
-*This page describes version 0.7.1. Before it, the settings looked different and some had other names.*
+*This page describes version 0.7.2. Before it, the settings looked different and some had other names.*
 
 ## The four settings most players change
 
 1. **Questions → New question every** — how often the teacher asks you. If the questions get in your way, raise it to 120 or 180 s. If you want more practice, lower it to 15 or 30 s.
-2. **Penalties → Penalty** — choose *none* to learn in peace, *5 monsters* or *hardcore (death)* if you like danger.
+2. **Rewards & penalties → Penalty** — choose *none* to learn in peace, *5 monsters* or *hardcore (death)* if you like danger.
 3. **Questions** — turn each kind on or off: questions with 4 answers, typing, voice, drawing.
 4. **Teacher → Repeating same phrase** — if the teacher repeats the same phrase too often while you mine or build, set it to *after 30 s* or *after 1 min*.
 
 ## First page
 
-**Language** is the language you learn; click it to go through the language files you installed. Below it are eight buttons: **Teacher**, **Questions**, **Penalties**, **Exam**, **Learned**, **Voice**, **Screen**, **Help**.
+**Language** is the language you learn; click it to go through the language files you installed. Below it are eight buttons: **Teacher**, **Questions**, **Rewards & penalties**, **Exam**, **Learned**, **Voice**, **Screen**, **Help**.
 
 ## Teacher
 
@@ -49,15 +49,18 @@ Turn on as many kinds as you like: the teacher picks one for each question. All 
 
 In singleplayer the game stops while a question is open. Voice questions do not stop it.
 
-## Penalties
+## Rewards & penalties
 
 | Setting | What it does | Values |
 |---|---|---|
-| **Penalty** | What a wrong answer does. *bad effects*: two of them, for a while. *5 monsters*: five hostile mobs appear around you (a right answer then brings five friendly ones). *lose a heart*: for good; 10 mistakes and you die. *hardcore (death)*: one mistake and you die. | none, **bad effects**, 5 monsters, lose a heart, hardcore (death) |
+| **Reward** | What a right answer brings. *good effects*: two of them, for a while. With the penalty *5 monsters*: five friendly mobs. *OFF*: nothing. | **good effects**, OFF |
+| **Good effects** | Click *choose…*: a list of all 18 good effects, each with ON/OFF. A right answer brings only the ones that are ON. | all **ON** |
+| **Penalty** | What a wrong answer does. *bad effects*: two of them, for a while. *5 monsters*: five hostile mobs appear around you (a right answer then brings five friendly ones, unless Reward is OFF). *lose a heart*: for good; 10 mistakes and you die. *hardcore (death)*: one mistake and you die. | none, **bad effects**, 5 monsters, lose a heart, hardcore (death) |
+| **Bad effects** | Click *choose…*: a list of all 16 bad effects, each with ON/OFF. The penalty *bad effects* brings only the ones that are ON. | all **ON** |
 | **Angry teacher** | What happens after too many mistakes in a row. *drops your items*: they are on the ground, pick them up. *takes your items*: they are gone for good, armour too. | **drops your items**, takes your items, OFF |
 | **Gets angry after** | Mistakes in a row; a right answer starts the count again. | 1–10 mistakes, **5** |
 
-A right answer always brings good effects. Hardcore worlds have no rule of their own since 0.7.1: the penalty you chose works there too.
+Hardcore worlds have no rule of their own since 0.7.1: the penalty you chose works there too.
 
 ## Exam
 
