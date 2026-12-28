@@ -135,6 +135,10 @@ From then on the helper starts with the game by itself and closes when you quit.
 - **No microphone?** Your first world asks; answer *No microphone* and voice questions are hidden. Settings → Voice → Microphone changes it.
 - **Found a bug or have an idea?** In the game: Settings → Help → *Report a problem* uploads the mod's logs and copies a link; paste it in #bug-reports on [our Discord](https://discord.gg/Sr5YVZEyk3). Or [open an issue](https://github.com/Larenlearn/learn-or-die/issues).
 
+## Museum of Words
+
+A separate Minecraft map for learning Chinese: walk among 2,282 words, click a thing and hear its name. 21 games, a zoo, 201 flags and a house of tones. Works on Minecraft 26.4 without the mod. $14.99, one time: [learnordie.me/museum](https://learnordie.me/museum/)
+
 ## Follow me
 
 Updates, new languages and videos:
